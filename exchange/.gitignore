@@ -1,0 +1,4 @@
+/node_modules
+/logsFolder
+package-lock.json
+dbrest(jm).js

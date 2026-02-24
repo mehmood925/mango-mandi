@@ -1,0 +1,4 @@
+{"_id":"60221acdbdf6eeea0bcda73c","user_id":"5facd67b3f7457169853bcd3","action":"buy","buy_currency":"ETH","sell_currency":"BTC","pair":"ETH_BTC","amount":1,"status":"partial_filled","unit_price":1,"fee":0.5,"filled_amount":3,"total_amount":1,"close_time":"2021-02-09T05:17:01.783Z","created_at":"2021-02-09T05:17:01.783Z","updated_at":"2021-02-09T05:17:01.783Z","deleted_at":"2021-02-09T05:17:01.783Z"}
+
+
+"{\"_id\":\"60221acdbdf6eeea0bcda73c\",\"user_id\":\"5facd67b3f7457169853bcd3\",\"action\":\"buy\",\"buy_currency\":\"ETH\",\"sell_currency\":\"BTC\",\"pair\":\"ETH_BTC\",\"amount\":1,\"status\":\"partial_filled\",\"unit_price\":1,\"fee\":0.5,\"filled_amount\":3,\"total_amount\":4,\"close_time\":\"2021-02-09T05:17:01.783Z\",\"created_at\":\"2021-02-09T05:17:01.783Z\",\"updated_at\":\"2021-02-09T05:17:01.783Z\",\"deleted_at\":\"2021-02-09T05:17:01.783Z\"}"

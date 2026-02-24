@@ -1,0 +1,39 @@
+{
+   "name": "testing",
+   "version": "1.0.0",
+   "description": "",
+   "main": "server.js",
+   "scripts": {
+      "test": "mocha",
+      "coverage": "nyc npm test"
+   },
+   "author": "",
+   "license": "ISC",
+   "dependencies": {
+      "acl": "^0.4.11",
+      "adm-zip": "^0.5.9",
+      "bcrypt": "^4.0.1",
+      "body-parser": "^1.19.0",
+      "chai": "^4.3.4",
+      "cors": "^2.8.5",
+      "express": "^4.17.1",
+      "ioredis": "^4.19.4",
+      "joi": "^13.7.0",
+      "jsonwebtoken": "^8.5.1",
+      "mocha": "^9.1.1",
+      "mongoose": "^5.13.11",
+      "node-async-loop": "^1.2.2",
+      "node-binance-api": "^0.4.29",
+      "node-coinmarketcap": "^0.2.0",
+      "node-cron": "^2.0.3",
+      "node-popup": "^0.1.14",
+      "percent": "^2.2.0",
+      "redis": "^3.0.2",
+      "save": "^2.4.0",
+      "sinon": "^11.1.2",
+      "sinon-chai": "^3.7.0",
+      "socket.io": "^2.3.0",
+      "socketio-auth": "^0.1.1",
+      "supertest": "^6.1.6"
+   }
+}
